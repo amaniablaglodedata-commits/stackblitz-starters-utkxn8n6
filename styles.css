@@ -2,6 +2,8 @@ body {
   margin: 0; /* 0 er nøytral og trenger ikke målenhet */
 }
 
+/* HEADER */
+
 header {
   display: flex;
   justify-content: space-between;
@@ -14,6 +16,13 @@ nav {
   gap: 16px;
 }
 
+.logo {
+  height: 32px;
+  width: 32px;
+  background-color: white;
+}
+
+/* MAIN */
 section {
   height: 100vh; /* vh registerer hvor stor skjermen til enheten er (vw gjelder samme regel) */
 }
@@ -24,24 +33,37 @@ img {
   background-color: grey;
 }
 
+/* HERO */
 .hero {
+  width: 100%; /* ikke nødvendig å ha med. kun for visuell forståelse av koden.*/
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px; /* Gap = mellomrom mellom to eller flere element */
 }
 
+.herotext {
+ width: 50vw;
+}
+
+.heroimage {
+ width: 50vw;
+}
+
+/* ABUTE */
 .about {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+/* PROJECTS */
 .projects {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
+  min-height: 100%;
 }
 
 .projectCard {
@@ -51,10 +73,43 @@ img {
   justify-content: center;
   width: 300px;
   border: 1px solid black;
+  height: 400px;
 }
 
-.logo {
-  height: 32px;
-  width: 32px;
-  background-color: white;
+/*FOOTER*/
+footer {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+
+/* MEDIA QUERY */
+@media (max-width: 426px) {
+ /* om skjermen er mindre enn 426px brukes CSS inne i @media istedenfor CSS utenfor */
+ body {
+  background-color: red;
+ }
+
+ .hero {
+  flex-direction: column;
+ }
+
+ .about {
+  flex-direction: column-reverse;
+ }
+
+ .projects {
+  flex-direction: column;
+  height: 100%;
+ }
+
+
+
+
+
+
+
 }
