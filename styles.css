@@ -1,0 +1,60 @@
+body {
+  margin: 0; /* 0 er nøytral og trenger ikke målenhet */
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px; /* Padding = mellomrom rundt hele elementet */
+  border-bottom: 3px solid black;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+section {
+  height: 100vh; /* vh registerer hvor stor skjermen til enheten er (vw gjelder samme regel) */
+}
+
+img {
+  max-width: 300px;
+  height: 300px;
+  background-color: grey;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px; /* Gap = mellomrom mellom to eller flere element */
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  border: 1px solid black;
+}
+
+.logo {
+  height: 32px;
+  width: 32px;
+  background-color: white;
+}
